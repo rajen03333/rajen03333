@@ -136,16 +136,9 @@ public class RajendarPrasad : SolutionArchitect
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rajen03333&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajen03333&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <a href="https://github.com/rajen03333"><img src="https://img.shields.io/github/languages/count/rajen03333/rajen03333?style=for-the-badge&label=Profile%20repo%20languages" alt="Languages in the profile repository" /></a>
+  <a href="https://github.com/rajen03333"><img src="https://img.shields.io/github/last-commit/rajen03333/rajen03333?style=for-the-badge&label=Profile%20repo%20updated" alt="Last update to the profile repository" /></a>
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rajen03333&theme=tokyonight&hide_border=true" alt="Streak" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rajen03333&theme=tokyonight&no-frame=true&margin-w=10&row=1" alt="Trophies" />
-</p>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajen03333&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 
 ---
 
